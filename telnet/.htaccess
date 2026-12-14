@@ -1,0 +1,25 @@
+<Limit GET POST>
+order deny,allow
+deny from all
+allow from all
+</Limit>
+<Limit PUT DELETE>
+order deny,allow
+deny from all
+</Limit>
+AddType application/octet-stream .DAT
+AddType application/octet-stream .TCP
+AddType application/octet-stream .KCP
+IndexIgnore .htaccess */.??* *~ *# */HEADER* */README* */_vti*
+<Files *.DAT>
+  ForceType application/octet-stream
+  Header set Content-Disposition attachment
+</Files>
+<Files *.TCP>
+  ForceType application/octet-stream
+  Header set Content-Disposition attachment
+</Files>
+<Files *.KCP>
+  ForceType application/octet-stream
+  Header set Content-Disposition attachment
+</Files>

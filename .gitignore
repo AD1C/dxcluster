@@ -1,0 +1,7 @@
+# Temporary files
+/all.txt
+/check_all.sh
+/dxcluster-2026-12-14.zip
+
+# Backups
+/backup-*/

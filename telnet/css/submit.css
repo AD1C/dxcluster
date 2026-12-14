@@ -1,0 +1,119 @@
+/* Submit a Node page-specific form styling */
+.submit-content {
+    max-width: 1120px;
+    margin: 0 auto 2em;
+    color: var(--color-text);
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+.submit-instructions {
+    margin: 0 0 1.5em;
+}
+
+.captcha-error {
+    margin: 0 0 1.25em;
+    padding: 12px 16px;
+    border: 1px solid #b00000;
+    border-left: 6px solid #b00000;
+    border-radius: 4px;
+    background: #fff0f0;
+    color: #a00000;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.submit-instructions p {
+    margin: 0 0 0.9em;
+}
+
+.submit-content h4 {
+    color: #b00000;
+}
+
+.node-submit-form {
+    margin: 0;
+}
+
+.node-submit-table {
+    width: 100%;
+    max-width: 1050px;
+    border-collapse: separate;
+    border-spacing: 0 7px;
+}
+
+.node-submit-table td {
+    padding: 4px 9px;
+    vertical-align: middle;
+}
+
+.node-submit-table td:first-child {
+    width: 260px;
+}
+
+.node-submit-table input[type="text"],
+.node-submit-table select {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 260px;
+    min-height: 36px;
+    padding: 6px 8px;
+    border: 1px solid var(--color-border);
+    border-radius: 3px;
+    background: #fff;
+    color: #111;
+    font: inherit;
+}
+
+.node-submit-table select {
+    max-width: 260px;
+}
+
+.node-submit-table input:focus,
+.node-submit-table select:focus {
+    outline: 2px solid var(--color-header);
+    outline-offset: 1px;
+}
+
+.node-submit-table .form-field-label {
+    color: var(--color-text);
+}
+
+#captchaimg {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+@media (max-width: 700px) {
+    .node-submit-table,
+    .node-submit-table tbody,
+    .node-submit-table tr,
+    .node-submit-table td { display: block; width: 100%; box-sizing: border-box; }
+    .node-submit-table { border-spacing: 0; }
+    .node-submit-table td:first-child { width: 100%; padding-bottom: 0; }
+    .node-submit-table td + td { padding-top: 2px; }
+    .node-submit-table input[type="text"],
+    .node-submit-table select { max-width: none; }
+}
+
+/* Validation labels and fixed-width select fields emitted by submit.php. */
+.node-submit-table .field-error-label {
+    color: red;
+}
+
+.node-submit-table select.node-select {
+    width: 170px;
+    max-width: 100%;
+}
+
+/* Descriptive classes replacing legacy CoffeeCup-generated names. */
+.submit-instructions .form-instruction {
+    margin: 0 0 0.9em;
+}
+
+.submit-instructions .error-highlight {
+    color: red;
+}

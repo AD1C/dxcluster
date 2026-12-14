@@ -1,0 +1,172 @@
+/* Telnet Directory page-specific styles */
+
+.telnet-intro {
+    font-size: medium;
+}
+
+.telnet-intro p {
+    margin: 0 0 12px;
+    font-weight: normal;
+}
+
+.telnet-controls {
+    margin: 14px 0;
+    text-align: center;
+}
+
+.telnet-filter-separator {
+    margin: 18px 0 14px;
+    border: 0;
+    border-top: 1px solid var(--color-border);
+}
+
+.telnet-filter-panel {
+
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 14px 18px;
+    border-radius: 6px;
+    background: var(--color-content-bg);
+}
+
+.telnet-controls form {
+    display: inline-block;
+    margin: 0 8px;
+}
+
+.telnet-controls select {
+    font: inherit;
+}
+
+/* Keep the Select All, Clear All, and Filter controls the same height
+   and center their labels vertically. */
+.telnet-controls button,
+.telnet-controls input[type="submit"] {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 26px;
+    padding: 2px 8px;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: 1;
+    vertical-align: middle;
+}
+
+.telnet-nodes,
+.telnet-nodes th,
+.telnet-nodes td,
+.telnet-nodes th *,
+.telnet-nodes td * {
+    font-family: Arial, sans-serif !important;
+}
+
+.telnet-nodes {
+    font-size: small;
+    table-layout: fixed;
+    margin: 18px auto;
+}
+
+.telnet-nodes th,
+.telnet-nodes td {
+    white-space: nowrap;
+}
+
+/* Give WEB/RF PORT a real 12% column width, including its header. */
+.telnet-nodes th:nth-child(3),
+.telnet-nodes td:nth-child(3) {
+    width: 12%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+
+.telnet-important {
+    font-size: medium;
+}
+
+.telnet-options {
+    margin: 18px 0;
+    font-size: medium;
+}
+
+.telnet-options-details {
+
+    margin: 12px 0 18px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: medium;
+}
+
+.telnet-options-details summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.telnet-options-details summary:focus-visible {
+    outline: 2px solid var(--color-header);
+    outline-offset: 3px;
+}
+
+
+.telnet-options dd {
+    margin-bottom: 5px;
+}
+
+@media (max-width: 700px) {
+    .telnet-content {
+        overflow-x: auto;
+    }
+
+    .telnet-nodes {
+        width: max-content;
+        min-width: 100%;
+    }
+}
+
+/* Software filters: two checkbox rows, with selection controls and Filter below. */
+.telnet-software-types {
+    margin: 0 auto 10px;
+    border-collapse: separate;
+    border-spacing: 12px 4px;
+}
+
+.telnet-software-types td {
+    padding: 0;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.telnet-software-types label {
+    cursor: pointer;
+}
+
+.telnet-software-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    max-width: 620px;
+    margin: 0 auto;
+}
+
+.telnet-software-selection {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Country and software filters share one form and one Filter action. */
+.telnet-country-filter {
+    margin: 0 auto 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.telnet-country-filter select {
+    min-width: 220px;
+    font: inherit;
+}

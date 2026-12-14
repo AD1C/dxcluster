@@ -1,0 +1,21 @@
+/* Home page content. Shared typography is supplied by .site-content. */
+.home-content {
+    display: block;
+    max-width: 1120px;
+    margin: 22px auto 2em;
+    padding: 18px 15px;
+    text-align: left;
+}
+
+
+.home-section-title {
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+    .home-content {
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+}

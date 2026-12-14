@@ -1,0 +1,58 @@
+/* Node submission confirmation page styling */
+.results-content {
+    max-width: 1120px;
+    margin: 0 15px 2em;
+    color: var(--color-text);
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+.results-intro {
+    margin: 0 0 1.5em;
+}
+
+.results-table-wrap {
+    width: calc(100% - 60px);
+    margin-left: 60px;
+    overflow-x: auto;
+}
+
+.results-table {
+    width: 100%;
+    max-width: 850px;
+    border-collapse: collapse;
+    background: transparent;
+}
+
+.results-table th,
+.results-table td {
+    padding: 5px 10px 5px 0;
+    border: 0;
+    background: transparent;
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+.results-table th {
+    width: 34%;
+    font-weight: bold;
+}
+
+.results-table strong {
+    font-weight: 700;
+}
+
+.results-return {
+    margin: 1.5em 0 0;
+}
+
+
+
+@media (max-width: 600px) {
+    .results-table-wrap { width: calc(100% - 24px); margin-left: 24px; }
+    .results-table th,
+    .results-table td { padding-right: 8px; }
+    .results-table th { width: 40%; }
+}

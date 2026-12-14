@@ -1,0 +1,62 @@
+/* Filters page content; shared site styling comes from dxc-common.css. */
+.filters-content {
+    box-sizing: border-box;
+    max-width: 1120px;
+    margin: 18px auto 2em;
+    text-align: left;
+}
+
+.filters-content p,
+.filters-content li {
+    margin-top: 0;
+    margin-bottom: 0.9em;
+}
+
+.filters-content ol,
+.filters-content ul {
+    padding-left: 2.2em;
+    margin-top: 0.35em;
+    margin-bottom: 1.2em;
+}
+
+.filters-content hr {
+    margin: 1.8em 0 1.2em;
+    border: 0;
+    border-top: 1px solid var(--color-border);
+}
+
+.filters-section-title {
+    margin: 0 0 0.8em;
+    color: var(--color-text);
+    font-family: Garamond, "Times New Roman", serif;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.filters-content pre {
+    box-sizing: border-box;
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 0.45em 0 1.15em 1.5em;
+    padding: 10px 14px;
+    border: 1px solid var(--color-border);
+    background: var(--color-content-bg);
+    color: #111;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.92em;
+    line-height: 1.45;
+    white-space: pre;
+}
+
+
+.filters-author-credit {
+    margin-bottom: 1.4em !important;
+    text-align: center;
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    .filters-content pre { margin-left: 0; padding: 9px; font-size: 0.82em; }
+    .filters-section-title { font-size: 21px; }
+}
